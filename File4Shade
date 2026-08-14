@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bimzzSKYY 🔥🤓</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at center, #292929, #050505);
+      color: white;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 600px;
+      text-align: center;
+      padding: 30px 20px;
+      animation: muncul 1s ease;
+    }
+
+    .emoji {
+      font-size: 70px;
+      margin-bottom: 15px;
+      animation: goyang 2s infinite;
+    }
+
+    h1 {
+      font-size: clamp(38px, 10vw, 65px);
+      text-shadow: 0 0 20px #ff4500;
+    }
+
+    .nama {
+      color: #ff5a00;
+    }
+
+    .subtitle {
+      margin-top: 15px;
+      color: #aaa;
+      font-size: 18px;
+    }
+
+    /* VIDEO */
+    .video-section {
+      margin-top: 35px;
+      padding: 22px;
+      border: 1px solid #ff5a00;
+      border-radius: 20px;
+      background: rgba(255, 69, 0, 0.06);
+      box-shadow: 0 0 25px rgba(255, 69, 0, 0.15);
+    }
+
+    .video-section h2 {
+      color: #ff6500;
+      margin-bottom: 10px;
+    }
+
+    .video-section p {
+      color: #999;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .video-btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 13px 25px;
+      border: 1px solid #ff5a00;
+      border-radius: 30px;
+      color: white;
+      background: transparent;
+      transition: .3s;
+    }
+
+    .video-btn:hover {
+      background: #ff5a00;
+      color: black;
+      box-shadow: 0 0 25px #ff4500;
+      transform: scale(1.05);
+    }
+
+    .footer {
+      margin-top: 30px;
+      color: #555;
+      font-size: 12px;
+    }
+
+    @keyframes muncul {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes goyang {
+      0%, 100% {
+        transform: rotate(-5deg);
+      }
+
+      50% {
+        transform: rotate(5deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="emoji">🔥🤓</div>
+
+    <h1>
+      Selamat Datang<br>
+      <span class="nama">Abangkuh!</span>
+    </h1>
+
+    <p class="subtitle">
+      Website ini punya <b>bimzzSKYY</b> 😎
+    </p>
+
+    <!-- VIDEO TIKTOK -->
+    <div class="video-section">
+
+      <h2>🔥 Video buat Abangkuh 🤓</h2>
+
+      <p>
+        Klik tombol di bawah buat nonton videonya.
+      </p>
+
+      <a
+        class="video-btn"
+        href="https://vm.tiktok.com/ZSVdCr23g/"
+        target="_blank">
+        ▶ Tonton Video
+      </a>
+
+    </div>
+
+    <div class="footer">
+      © 2026 bimzzSKYY
+    </div>
+
+  </div>
+
+</body>
+</html>
